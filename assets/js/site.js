@@ -1,7 +1,7 @@
 /* Catch site — shared behavior: scroll-reveal + mobile nav */
 (function () {
   // Scroll reveal via IntersectionObserver
-  var els = document.querySelectorAll('.reveal');
+  var els = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window && els.length) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {

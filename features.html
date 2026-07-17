@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Features — Catch</title>
-  <meta name="description" content="Everything inside Catch: ErgScan, lineups, practice plans, erg leaderboards, team comms, regatta tracking, gear, wellness — for athletes, coaches, and recreational rowers." />
-  <meta name="theme-color" content="#121212" />
+  <meta name="description" content="ErgScan, lineups, Radio, erg leaderboards, practice plans, regattas, gear and more — for athletes, coaches, and anyone who rows." />
+  <meta name="theme-color" content="#101012" />
   <meta property="og:title" content="Features — Catch" />
-  <meta property="og:description" content="ErgScan, lineups, practice plans, erg leaderboards, team comms, regattas and more — for athletes, coaches, and recreational rowers." />
+  <meta property="og:description" content="ErgScan, lineups, Radio, leaderboards, regattas and more — for athletes, coaches, and rowers." />
   <meta property="og:image" content="/assets/icons/icon-512.png" />
   <link rel="icon" href="/assets/icons/favicon-32.png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
@@ -16,260 +16,148 @@
   <link rel="stylesheet" href="/assets/css/styles.css" />
 </head>
 <body>
-  <div class="bg-river" aria-hidden="true">
-    <svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <path fill="none" stroke="#3B6EF8" stroke-width="1.4" opacity="0.5" d="M0,180 C240,120 480,240 720,180 C960,120 1200,240 1440,180 C1680,120 1920,240 2160,180 C2400,120 2640,240 2880,180" />
-      <path fill="none" stroke="#3B6EF8" stroke-width="1" opacity="0.3" d="M0,230 C240,180 480,290 720,230 C960,180 1200,290 1440,230 C1680,180 1920,290 2160,230 C2400,180 2640,290 2880,230" />
-    </svg>
-  </div>
-
+  <div class="grain" aria-hidden="true"></div>
   <div class="page">
-    <nav class="nav">
-      <div class="container">
-        <a class="lockup" href="/index.html" aria-label="Catch home">
-          <img src="/assets/brand/catch-mark.png" alt="" />
-          <span class="wordmark wordmark-white" style="font-size:19px;">Catch</span>
-        </a>
-        <div class="nav-links" id="navLinks">
-          <a href="/features.html">Features</a>
-          <a href="/progress.html">Progress</a>
-          <a href="/about.html">About</a>
-          <a href="/index.html#waitlist">Waitlist</a>
-        </div>
-        <div class="nav-cta">
-          <span class="badge badge-ios"> Coming to iOS</span>
-          <a href="/index.html#waitlist" class="btn btn-primary nav-cta-primary">Join waitlist</a>
-          <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
-          </button>
-        </div>
-      </div>
-    </nav>
 
-    <!-- PAGE HEADER -->
-    <header class="section" style="padding-bottom:32px;">
-      <div class="container center">
-        <span class="eyebrow center-bar reveal">Features</span>
-        <h1 class="h-section mt-16 balance mx-auto reveal reveal-delay-1" style="max-width:16ch;">Everything your program juggles, in one app.</h1>
-        <p class="lead mt-16 measure mx-auto reveal reveal-delay-2">From the erg room to race day — for athletes, coaches, and anyone who rows. Here's what's inside.</p>
+    <header class="masthead">
+      <div class="wrap">
+        <a class="brand" href="/index.html" aria-label="Catch home"><img src="/assets/brand/catch-mark.png" alt="" /><span class="wm">Catch</span></a>
+        <nav class="nav-links" id="navLinks">
+          <a href="/features.html">Features</a><a href="/progress.html">Progress</a><a href="/about.html">About</a><a href="/index.html#waitlist">Waitlist</a>
+        </nav>
+        <div class="nav-right">
+          <span class="flag ios">Coming to iOS</span>
+          <a href="/index.html#waitlist" class="btn btn-solid">Join waitlist</a>
+          <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+        </div>
       </div>
     </header>
 
-    <!-- ERGSCAN HERO FEATURE -->
-    <section class="section-sm">
-      <div class="container">
-        <div class="split">
-          <div class="reveal">
-            <span class="badge badge-blue">Hero feature</span>
-            <h2 class="h-section mt-16" style="font-size:clamp(28px,3.6vw,38px);">ErgScan</h2>
-            <p class="lead mt-12 measure">Point your phone at a Concept2 PM5 or PM6 and Catch reads the monitor — split, watts, stroke rate and every interval land in your log automatically. No manual entry, no spreadsheet after a hard piece.</p>
-            <div class="row wrap gap-12 mt-24">
-              <span class="badge badge-blue">On-device OCR</span>
-              <span class="badge badge-blue">Interval splits</span>
-              <span class="badge badge-blue">Submit to coach leaderboards</span>
+    <!-- HEADER -->
+    <section class="section" style="padding-bottom:40px;">
+      <div class="wrap">
+        <span class="lane-label rv"><span class="n">Features</span> Everything in the boat</span>
+        <h1 class="d1 mt-24 rv rv-1" style="max-width:15ch;">Everything your program <span class="serif-accent">juggles.</span></h1>
+        <p class="body-lg mt-24 measure rv rv-2">From the erg room to race day — for the rowers, the coaches, and anyone putting in metres on their own. Here's the whole thing.</p>
+      </div>
+    </section>
+
+    <!-- ERGSCAN -->
+    <section class="section-tight lanes-bg">
+      <div class="wrap">
+        <div class="duo">
+          <div class="rv">
+            <span class="lane-label"><span class="n">Lane 01</span> The hero feature</span>
+            <h2 class="d2 mt-24">ErgScan</h2>
+            <p class="body-lg mt-24 measure-sm">Point your phone at a PM5 or PM6 and Catch reads the monitor for you — split, watts, rate and every interval, straight into your log. No manual entry, no spreadsheet after a hard piece.</p>
+            <div class="flex items-center gap-16 wrap-w mt-32">
+              <span class="flag">On-device OCR</span><span class="flag">Every interval</span><span class="flag">Straight to leaderboards</span>
             </div>
           </div>
-          <div class="split-media reveal reveal-delay-2">
-            <div class="phone phone-halo">
-              <div class="phone-screen placeholder" data-shot="ergscan">
-                <div class="phone-placeholder-inner"><img src="/assets/brand/catch-mark.png" alt="" /><div class="lbl">ErgScan &mdash; screenshot</div></div>
-              </div>
-            </div>
+          <div class="duo-media rv rv-2" style="justify-self:center;">
+            <div class="phone phone--tilt-l"><div class="phone-screen ph" data-shot="ergscan"><div class="ph-in"><img src="/assets/brand/catch-mark.png" alt="" /><div class="l">ErgScan</div></div></div></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ATHLETE FEATURES -->
-    <section class="section">
-      <div class="container">
-        <div class="reveal">
-          <span class="eyebrow">For athletes</span>
-          <h2 class="h-section mt-16">Your season, in your pocket.</h2>
-          <p class="muted mt-8">Always free for athletes.</p>
+    <!-- ATHLETES -->
+    <section class="section-tight">
+      <div class="wrap">
+        <div class="lane-rule rv"><span class="tag">For athletes · always free</span><span class="track"></span><span class="tag">Lane 02</span></div>
+        <div class="rows mt-40">
+          <div class="f-row rv"><div class="idx">01</div><h3>Your home screen</h3><div class="desc">Today's practice plan and erg session, your RSVP, a quick wellness check-in, announcements and a feed of what the squad's been up to — the first thing you open.</div></div>
+          <div class="f-row rv"><div class="idx">02</div><h3>Solo sessions</h3><div class="desc">Log the metres you put in on your own — type, distance or time, split, rate, watts, how it felt — and pick who sees it: just you, your coach, or the team.<span class="meta">private · coach · team</span></div></div>
+          <div class="f-row rv"><div class="idx">03</div><h3>Your goal</h3><div class="desc">Set a target — an event, a split, a date — and watch a progress bar and projection tell you if you're on track. Hit it and the app makes a thing of it.</div></div>
+          <div class="f-row rv"><div class="idx">04</div><h3>PRs worth celebrating</h3><div class="desc">Beat a personal best and Catch knows. It marks the moment, and the record updates everywhere it shows up.</div></div>
+          <div class="f-row rv"><div class="idx">05</div><h3>Team feed</h3><div class="desc">A feed of your teammates' sessions and milestones, with a fist-bump when someone puts down a good one.</div></div>
+          <div class="f-row rv"><div class="idx">06</div><h3>Wellness check-in</h3><div class="desc">A ten-second mood-and-soreness check-in when your coach turns it on. They see the team's averages — never your notes.</div></div>
         </div>
-        <div class="grid grid-3 mt-40">
-          <div class="card card-hover reveal">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
-            <h3 class="h-card">Home dashboard</h3>
-            <p class="muted mt-8">Today's practice plan and erg session, your RSVP, wellness check-in, announcements, personal stats and a live team activity feed — the first thing you see.</p>
+      </div>
+    </section>
+
+    <!-- COACHES -->
+    <section class="section-tight">
+      <div class="wrap">
+        <div class="lane-rule rv"><span class="tag">For coaches</span><span class="track"></span><span class="tag">Lane 03</span></div>
+        <div class="duo mt-40">
+          <div class="rv">
+            <h2 class="d3">The whole squad, one screen.</h2>
+            <p class="body-lg mt-20 measure-sm">Today's practice with a tri-colour attendance bar, a running clock, quick actions and a health board you build yourself — weather, wind, team-average split, attendance, days to the next regatta, team wellness. Drag the tiles where you want them.</p>
           </div>
-          <div class="card card-hover reveal reveal-delay-1">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div>
-            <h3 class="h-card">Solo Sessions</h3>
-            <p class="muted mt-8">Log erg work outside practice — workout type, distance or duration, split, rate, watts and effort — and choose who sees it: private, coach, or team.</p>
+          <div class="duo-media rv rv-2" style="justify-self:center;">
+            <div class="phone phone--tilt"><div class="phone-screen ph" data-shot="coach-dash"><div class="ph-in"><img src="/assets/brand/catch-mark.png" alt="" /><div class="l">Coach dashboard</div></div></div></div>
           </div>
-          <div class="card card-hover reveal reveal-delay-2">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
-            <h3 class="h-card">My Goal</h3>
-            <p class="muted mt-8">Set a target event, split and date. A progress bar and projection track how you're trending — and goal-day gets a full-screen confetti moment.</p>
+        </div>
+        <div class="rows mt-56">
+          <div class="f-row rv"><div class="idx">01</div><h3>Roster</h3><div class="desc">Every rower with seat, side, weight and status, weekly training-load at a glance, and a full profile each — erg history, lineups, attendance.</div></div>
+          <div class="f-row rv"><div class="idx">02</div><h3>Lineup builder</h3><div class="desc">Drop rowers into seats with sides, and Catch flags the clashes before you launch. Draft it, then lock it.<span class="meta">8+ · 4+ · 4x · 2x · 1x</span></div></div>
+          <div class="f-row rv"><div class="idx">03</div><h3>Schedule &amp; practice plans</h3><div class="desc">Practice cards with RSVP breakdowns and water conditions, plus plans laid out in order — warmup, main set, intervals, cool-down.</div></div>
+          <div class="f-row rv"><div class="idx">04</div><h3>Erg sessions &amp; leaderboards</h3><div class="desc">Set a session, rowers submit results (or scan them in), and watch a live ranking with medals up top. One tap to CSV.</div></div>
+          <div class="f-row rv"><div class="idx">05</div><h3>Records &amp; medals</h3><div class="desc">Best splits per event — 2k, 5k, 6k, 30min — with medals and trend arrows across the whole team.</div></div>
+          <div class="f-row rv"><div class="idx">06</div><h3>More than one coach</h3><div class="desc">Head, assistant and freshman roles with squad-scoped roster and channel visibility, plus a regatta planner for the logistics.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RADIO / DISCOVER -->
+    <section class="section-tight lanes-bg">
+      <div class="wrap">
+        <div class="duo reverse">
+          <div class="rv">
+            <span class="lane-label"><span class="n">Lane 04</span> For everyone</span>
+            <h2 class="d2 mt-24">Radio, regattas &amp; gear.</h2>
+            <p class="body-lg mt-24 measure-sm"><strong style="color:var(--text);">Radio</strong> is where the team talks — squad channels, pinned lineups, coach announcements that don't scroll away, reactions and DMs. Track the regattas you care about, and browse a gear catalogue with the odd limited-time deal.</p>
+            <div class="flex items-center gap-16 wrap-w mt-32"><span class="flag">Radio channels &amp; DMs</span><span class="flag">Regatta tracker</span><span class="flag">Gear &amp; deals</span></div>
           </div>
-          <div class="card card-hover reveal">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.1L12 17l-5.5 2.3 1-6.1L3 8.9 9 8z"/></svg></div>
-            <h3 class="h-card">PR celebrations</h3>
-            <p class="muted mt-8">Beat a personal best and Catch knows — a full-screen celebration marks the moment, and the record updates everywhere.</p>
-          </div>
-          <div class="card card-hover reveal reveal-delay-1">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
-            <h3 class="h-card">Team activity feed</h3>
-            <p class="muted mt-8">A Strava-style feed of your teammates' sessions and milestones — with fist-bump reactions to cheer each other on.</p>
-          </div>
-          <div class="card card-hover reveal reveal-delay-2">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-            <h3 class="h-card">Wellness check-ins</h3>
-            <p class="muted mt-8">A quick daily mood and soreness check-in when your coach enables it. Coaches see team averages — never your private notes.</p>
+          <div class="duo-media rv rv-2" style="justify-self:center;">
+            <div class="phone phone--tilt-l"><div class="phone-screen ph" data-shot="radio"><div class="ph-in"><img src="/assets/brand/catch-mark.png" alt="" /><div class="l">Radio</div></div></div></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- COACH FEATURES -->
-    <section class="section">
-      <div class="container">
-        <div class="reveal">
-          <span class="eyebrow">For coaches</span>
-          <h2 class="h-section mt-16">A command center for the whole squad.</h2>
-        </div>
-
-        <div class="split mt-40">
-          <div class="reveal">
-            <h3 class="h-card">Coach dashboard</h3>
-            <p class="muted mt-8">Today's practice with a tri-color attendance bar, a live clock, quick actions, and a customizable Team Health board — temperature, wind, team average split, attendance rate, days to the next regatta, team wellness — drag to reorder.</p>
-          </div>
-          <div class="split-media reveal reveal-delay-2">
-            <div class="phone phone-halo">
-              <div class="phone-screen placeholder" data-shot="coach-dash">
-                <div class="phone-placeholder-inner"><img src="/assets/brand/catch-mark.png" alt="" /><div class="lbl">Coach dashboard &mdash; screenshot</div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="grid grid-3 mt-56">
-          <div class="card card-hover reveal">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-            <h3 class="h-card">Roster</h3>
-            <p class="muted mt-8">Every athlete with seat, side, weight and status, weekly training-load pills, and full per-athlete profiles — erg history, lineups and attendance.</p>
-          </div>
-          <div class="card card-hover reveal reveal-delay-1">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></div>
-            <h3 class="h-card">Lineup builder</h3>
-            <p class="muted mt-8">Boat classes 8+, 4+, 4x, 2x, 1x. Assign athletes per seat with port/starboard sides, catch conflicts automatically, and move from draft to locked.</p>
-          </div>
-          <div class="card card-hover reveal reveal-delay-2">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
-            <h3 class="h-card">Schedule &amp; practice plans</h3>
-            <p class="muted mt-8">Practice cards with RSVP breakdowns and water conditions, plus ordered practice plans — warmup, main set, intervals, cool-down.</p>
-          </div>
-          <div class="card card-hover reveal">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7"/><rect x="12" y="6" width="3" height="11"/><rect x="17" y="13" width="3" height="4"/></svg></div>
-            <h3 class="h-card">Erg sessions &amp; leaderboards</h3>
-            <p class="muted mt-8">Create a session, athletes submit results (or ErgScan them in), and watch a live-ranked leaderboard with gold/silver/bronze — export to CSV anytime.</p>
-          </div>
-          <div class="card card-hover reveal reveal-delay-1">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5L18 22l-6-3-6 3 2.5-8.5"/></svg></div>
-            <h3 class="h-card">Leaderboard &amp; records</h3>
-            <p class="muted mt-8">Best splits per event — 2k, 5k, 6k, 30min — with medal badges and trend arrows across the team.</p>
-          </div>
-          <div class="card card-hover reveal reveal-delay-2">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
-            <h3 class="h-card">Multi-coach hierarchy</h3>
-            <p class="muted mt-8">Head, assistant and freshman coach roles with squad-scoped roster and channel visibility — plus a regatta planner for logistics and entries.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TEAM COMMS + DISCOVER -->
-    <section class="section">
-      <div class="container">
-        <div class="split reverse">
-          <div class="reveal">
-            <span class="eyebrow">For everyone</span>
-            <h2 class="h-section mt-16" style="font-size:clamp(28px,3.6vw,38px);">Comms, regattas &amp; gear</h2>
-            <p class="muted mt-12 measure">Squad channels replace the group chat — role badges, coach-tinted bubbles, pinned and official messages, reactions, search, link previews and 1:1 DMs. Track live and upcoming regattas, bookmark the ones you care about, and browse a curated gear catalog with limited-time deals.</p>
-            <div class="row wrap gap-12 mt-24">
-              <span class="badge badge-blue">Squad channels &amp; DMs</span>
-              <span class="badge badge-blue">Regatta tracker</span>
-              <span class="badge badge-blue">Gear &amp; deals</span>
-            </div>
-          </div>
-          <div class="split-media reveal reveal-delay-2">
-            <div class="phone phone-halo">
-              <div class="phone-screen placeholder" data-shot="comms">
-                <div class="phone-placeholder-inner"><img src="/assets/brand/catch-mark.png" alt="" /><div class="lbl">Team comms &mdash; screenshot</div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- NATIVE iOS SECTION -->
-    <section class="section-sm">
-      <div class="container">
-        <div class="card reveal" style="padding:32px;">
-          <span class="badge badge-ios"> Coming with the iOS app</span>
-          <h2 class="h-section mt-16" style="font-size:clamp(26px,3.4vw,34px);">The pieces only a native app can do.</h2>
-          <p class="muted mt-12 measure">A few features need Apple's native capabilities — they're scaffolded and arrive with the iPhone release, not available in the browser build yet. We'd rather ship them right than fake them.</p>
-          <div class="grid grid-3 mt-32">
-            <div>
-              <h3 class="h-card" style="font-size:17px;">Bluetooth erg pairing</h3>
-              <p class="muted mt-8" style="font-size:14px;">Live-connect to PM5 / PM6 monitors over Bluetooth — impossible from a browser, native-only.</p>
-            </div>
-            <div>
-              <h3 class="h-card" style="font-size:17px;">Apple HealthKit</h3>
-              <p class="muted mt-8" style="font-size:14px;">Sync workouts and vitals with the Health app on your iPhone and Apple Watch.</p>
-            </div>
-            <div>
-              <h3 class="h-card" style="font-size:17px;">Push notifications</h3>
-              <p class="muted mt-8" style="font-size:14px;">Real native alerts for lineups, announcements and practice changes.</p>
-            </div>
-          </div>
+    <!-- NATIVE iOS -->
+    <section class="section-tight">
+      <div class="wrap">
+        <div class="lane-rule rv"><span class="tag">Coming with the iPhone app</span><span class="track"></span><span class="tag">Lane 05</span></div>
+        <h2 class="d3 mt-40 rv" style="max-width:20ch;">A few things only a native app can do — so we're doing them properly.</h2>
+        <p class="body mt-16 measure rv">These need Apple's native bits. They're scaffolded and arrive with the App Store release, not the browser build. We'd rather ship them right than fake them.</p>
+        <div class="rows mt-40">
+          <div class="f-row rv"><div class="idx">—</div><h3>Bluetooth erg pairing</h3><div class="desc">Live-connect to PM5 and PM6 monitors over Bluetooth. Genuinely impossible from a browser — native only.</div></div>
+          <div class="f-row rv"><div class="idx">—</div><h3>Apple HealthKit</h3><div class="desc">Sync workouts and vitals with Health on your iPhone and Apple Watch.</div></div>
+          <div class="f-row rv"><div class="idx">—</div><h3>Push notifications</h3><div class="desc">Proper native alerts for lineups, announcements and practice changes.</div></div>
         </div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section class="section">
-      <div class="container">
-        <div class="cta-band reveal">
-          <h2 class="h-section balance mx-auto" style="max-width:18ch;">Want it the day it drops?</h2>
-          <p class="lead mt-12 mx-auto measure">Join the waitlist for launch news and early access.</p>
-          <div class="mt-32" style="display:flex;justify-content:center;">
-            <div style="width:100%;max-width:460px;">
-              <form class="waitlist-form center-form" data-source="features" novalidate>
-                <input type="email" name="email" placeholder="you@rowingteam.com" autocomplete="email" aria-label="Email address" required />
-                <button type="submit" class="btn btn-primary">Join the waitlist</button>
-              </form>
-              <div class="form-msg" role="status" aria-live="polite"></div>
-              <p class="waitlist-note">Free for athletes · No spam, ever.</p>
-            </div>
+    <section class="section-tight">
+      <div class="wrap">
+        <hr class="rule-strong rv" />
+        <div class="mt-56 rv" style="display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;">
+          <div><h2 class="d2" style="max-width:14ch;">Want it the day it drops?</h2><p class="body-lg mt-20 measure-sm">Join the waitlist for launch news and early access.</p></div>
+          <div style="width:100%;max-width:420px;">
+            <form class="wl" data-source="features" novalidate><input type="email" name="email" placeholder="you@rowingteam.com" autocomplete="email" aria-label="Email address" required /><button type="submit">Join waitlist</button></form>
+            <div class="form-msg" role="status" aria-live="polite"></div>
+            <p class="form-note">Free for athletes · Coming to iOS</p>
           </div>
         </div>
       </div>
     </section>
 
     <footer class="footer">
-      <div class="container">
-        <div class="footer-top">
-          <div style="max-width:300px;">
-            <div class="lockup"><img src="/assets/brand/catch-mark.png" alt="" /><span class="wordmark wordmark-white" style="font-size:19px;">Catch</span></div>
-            <p class="tertiary mt-12" style="font-size:14px;">Your rowing. All in one place. Built by a coxswain who needed it.</p>
-          </div>
-          <div class="footer-links">
-            <div class="footer-col"><h4>Product</h4><a href="/features.html">Features</a><a href="/progress.html">Progress</a><a href="/index.html#waitlist">Join waitlist</a></div>
-            <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="mailto:hello@catchrowing.app">Contact</a></div>
-          </div>
+      <div class="wrap">
+        <div class="top">
+          <div class="about"><a class="brand" href="/index.html"><img src="/assets/brand/catch-mark.png" alt="" /><span class="wm">Catch</span></a><p class="text-3 mt-16" style="font-size:14px;max-width:34ch;">Your rowing, all in one place. Built by a rower who needed it.</p></div>
+          <div><h4>Product</h4><a class="fl" href="/features.html">Features</a><a class="fl" href="/progress.html">Progress</a><a class="fl" href="/index.html#waitlist">Join waitlist</a></div>
+          <div><h4>Company</h4><a class="fl" href="/about.html">About</a><a class="fl" href="mailto:hello@catchrowing.app">Contact</a></div>
         </div>
-        <div class="footer-bottom">
-          <span>© 2026 Kyne Creative Studio. All rights reserved.</span>
-          <span>Catch is in active development · Coming to iOS</span>
-        </div>
+        <div class="bottom"><span>© 2026 Kyne Creative Studio</span><span>In active development · Coming to iOS</span></div>
       </div>
     </footer>
-  </div>
 
+  </div>
   <script src="/assets/js/config.js"></script>
   <script src="/assets/js/site.js"></script>
   <script src="/assets/js/waitlist.js"></script>

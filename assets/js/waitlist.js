@@ -8,7 +8,7 @@
 
   function isEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
 
-  document.querySelectorAll('form.waitlist-form').forEach(function (form) {
+  document.querySelectorAll('form.wl').forEach(function (form) {
     var input = form.querySelector('input[type="email"]');
     var btn = form.querySelector('button[type="submit"]');
     var msg = form.parentElement.querySelector('.form-msg') || (function () {
