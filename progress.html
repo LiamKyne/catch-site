@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Progress — Catch</title>
+  <meta name="description" content="Catch is being built in public. Here's exactly what's shipped, what's in progress, and what's next on the road to the iOS launch." />
+  <meta name="theme-color" content="#121212" />
+  <meta property="og:title" content="Progress — Catch" />
+  <meta property="og:description" content="Building in public: what's shipped, what's in progress, and what's next on the road to the iOS launch." />
+  <meta property="og:image" content="/assets/icons/icon-512.png" />
+  <link rel="icon" href="/assets/icons/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-river" aria-hidden="true">
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill="none" stroke="#3B6EF8" stroke-width="1.4" opacity="0.5" d="M0,180 C240,120 480,240 720,180 C960,120 1200,240 1440,180 C1680,120 1920,240 2160,180 C2400,120 2640,240 2880,180" />
+      <path fill="none" stroke="#3B6EF8" stroke-width="1" opacity="0.3" d="M0,230 C240,180 480,290 720,230 C960,180 1200,290 1440,230 C1680,180 1920,290 2160,230 C2400,180 2640,290 2880,230" />
+    </svg>
+  </div>
+
+  <div class="page">
+    <nav class="nav">
+      <div class="container">
+        <a class="lockup" href="/index.html" aria-label="Catch home">
+          <img src="/assets/brand/catch-mark.png" alt="" />
+          <span class="wordmark wordmark-white" style="font-size:19px;">Catch</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="/features.html">Features</a>
+          <a href="/progress.html">Progress</a>
+          <a href="/about.html">About</a>
+          <a href="/index.html#waitlist">Waitlist</a>
+        </div>
+        <div class="nav-cta">
+          <span class="badge badge-ios"> Coming to iOS</span>
+          <a href="/index.html#waitlist" class="btn btn-primary nav-cta-primary">Join waitlist</a>
+          <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="section" style="padding-bottom:24px;">
+      <div class="container center">
+        <span class="pill reveal"><span class="dot"></span> Building in public</span>
+        <h1 class="h-section mt-24 balance mx-auto reveal reveal-delay-1" style="max-width:18ch;">We're showing our work.</h1>
+        <p class="lead mt-16 measure mx-auto reveal reveal-delay-2">Catch is in active development. Most of the app is built and clickable today; a few pieces arrive with the native iOS release. No smoke, no mirrors — here's exactly where things stand.</p>
+        <div class="status-legend reveal reveal-delay-2">
+          <span class="status-key"><span class="status-mark done">✓</span> Shipped &amp; in the app</span>
+          <span class="status-key"><span class="status-mark wip">◐</span> In progress</span>
+          <span class="status-key"><span class="status-mark next">○</span> Next up</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- OVERALL PROGRESS METERS -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="grid grid-2 reveal">
+          <div class="card">
+            <div class="row jc-between" style="margin-bottom:10px;"><span style="font-weight:600;">Core app &amp; UI</span><span class="badge badge-green">Shipped</span></div>
+            <div class="meter"><span style="width:96%"></span></div>
+            <p class="tertiary mt-12" style="font-size:13px;">The full role-based experience — athlete, coach, recreational — is built, themed and clickable end to end.</p>
+          </div>
+          <div class="card">
+            <div class="row jc-between" style="margin-bottom:10px;"><span style="font-weight:600;">Live data &amp; backend</span><span class="badge badge-gold">In progress</span></div>
+            <div class="meter"><span style="width:62%"></span></div>
+            <p class="tertiary mt-12" style="font-size:13px;">Moving screens off demo data onto a real Supabase backend, screen by screen — auth, teams, roster, comms, announcements and more are already live.</p>
+          </div>
+          <div class="card">
+            <div class="row jc-between" style="margin-bottom:10px;"><span style="font-weight:600;">ErgScan (camera OCR)</span><span class="badge badge-gold">In progress</span></div>
+            <div class="meter"><span style="width:70%"></span></div>
+            <p class="tertiary mt-12" style="font-size:13px;">Reading PM5/PM6 monitors with on-device OCR — the flow works; polishing accuracy across lighting and monitor models.</p>
+          </div>
+          <div class="card">
+            <div class="row jc-between" style="margin-bottom:10px;"><span style="font-weight:600;">Native iOS (BLE, HealthKit, push)</span><span class="badge badge-ios">Next up</span></div>
+            <div class="meter"><span style="width:22%"></span></div>
+            <p class="tertiary mt-12" style="font-size:13px;">The native shell is scaffolded. Real Bluetooth erg pairing, HealthKit and push notifications land with the App Store release.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATUS BOARD -->
+    <section class="section">
+      <div class="container">
+        <div class="center reveal">
+          <span class="eyebrow center-bar">The board</span>
+          <h2 class="h-section mt-16 balance">Shipped, in progress, and next.</h2>
+        </div>
+
+        <div class="grid grid-3 mt-40" style="align-items:start;">
+          <!-- SHIPPED -->
+          <div class="roadmap-col reveal">
+            <h3><span class="status-mark done">✓</span> Shipped</h3>
+            <ul class="roadmap-list mt-16">
+              <li class="roadmap-item"><span class="status-mark done">✓</span><div><div class="ri-title">Role-based app</div><div class="ri-desc">Athlete, coach &amp; recreational experiences, fully themed.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark done">✓</span><div><div class="ri-title">Accounts &amp; team join</div><div class="ri-desc">Real auth + invite-code team create/join on Supabase.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark done">✓</span><div><div class="ri-title">Roster &amp; team comms</div><div class="ri-desc">Live roster and squad channels with DMs, running on real data.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark done">✓</span><div><div class="ri-title">Lineup builder</div><div class="ri-desc">Seats, sides and conflict detection across boat classes.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark done">✓</span><div><div class="ri-title">Erg leaderboards &amp; records</div><div class="ri-desc">Live rankings, medals, team records and CSV export.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark done">✓</span><div><div class="ri-title">Regattas &amp; gear</div><div class="ri-desc">Regatta tracker and a curated gear catalog with deals.</div></div></li>
+            </ul>
+          </div>
+
+          <!-- IN PROGRESS -->
+          <div class="roadmap-col reveal reveal-delay-1">
+            <h3><span class="status-mark wip">◐</span> In progress</h3>
+            <ul class="roadmap-list mt-16">
+              <li class="roadmap-item"><span class="status-mark wip">◐</span><div><div class="ri-title">Everything on live data</div><div class="ri-desc">Migrating the remaining demo screens to real Supabase.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark wip">◐</span><div><div class="ri-title">ErgScan accuracy</div><div class="ri-desc">Tuning OCR across monitors and lighting conditions.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark wip">◐</span><div><div class="ri-title">Coach analytics</div><div class="ri-desc">Deeper training-load and attendance insight.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark wip">◐</span><div><div class="ri-title">Discover hub</div><div class="ri-desc">A browsable home for news + regattas.</div></div></li>
+            </ul>
+          </div>
+
+          <!-- NEXT -->
+          <div class="roadmap-col reveal reveal-delay-2">
+            <h3><span class="status-mark next">○</span> Next up</h3>
+            <ul class="roadmap-list mt-16">
+              <li class="roadmap-item"><span class="status-mark next">○</span><div><div class="ri-title">iOS App Store release</div><div class="ri-desc">The native iPhone app — the main event.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark next">○</span><div><div class="ri-title">Bluetooth erg pairing</div><div class="ri-desc">Live PM5/PM6 connection over BLE (native-only).</div></div></li>
+              <li class="roadmap-item"><span class="status-mark next">○</span><div><div class="ri-title">Apple HealthKit</div><div class="ri-desc">Sync with the Health app and Apple Watch.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark next">○</span><div><div class="ri-title">Push notifications</div><div class="ri-desc">Native alerts for lineups and announcements.</div></div></li>
+              <li class="roadmap-item"><span class="status-mark next">○</span><div><div class="ri-title">Video &amp; multi-team clubs</div><div class="ri-desc">On the longer-term roadmap.</div></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="center tertiary mt-40 reveal" style="font-size:13px;">Status reflects active development and will keep moving. Roadmap items and their order may change.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-sm" style="padding-bottom:88px;">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2 class="h-section balance mx-auto" style="max-width:20ch;">Follow along — and be there at launch.</h2>
+          <p class="lead mt-12 mx-auto measure">Join the waitlist for progress updates and the App Store release.</p>
+          <div class="mt-32" style="display:flex;justify-content:center;">
+            <div style="width:100%;max-width:460px;">
+              <form class="waitlist-form center-form" data-source="progress" novalidate>
+                <input type="email" name="email" placeholder="you@rowingteam.com" autocomplete="email" aria-label="Email address" required />
+                <button type="submit" class="btn btn-primary">Join the waitlist</button>
+              </form>
+              <div class="form-msg" role="status" aria-live="polite"></div>
+              <p class="waitlist-note">No spam, ever. Just launch news.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div style="max-width:300px;">
+            <div class="lockup"><img src="/assets/brand/catch-mark.png" alt="" /><span class="wordmark wordmark-white" style="font-size:19px;">Catch</span></div>
+            <p class="tertiary mt-12" style="font-size:14px;">Your rowing. All in one place. Built by a coxswain who needed it.</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-col"><h4>Product</h4><a href="/features.html">Features</a><a href="/progress.html">Progress</a><a href="/index.html#waitlist">Join waitlist</a></div>
+            <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="mailto:hello@catchrowing.app">Contact</a></div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Kyne Creative Studio. All rights reserved.</span>
+          <span>Catch is in active development · Coming to iOS</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/site.js"></script>
+  <script src="/assets/js/waitlist.js"></script>
+</body>
+</html>
