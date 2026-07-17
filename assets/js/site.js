@@ -1,7 +1,12 @@
-/* Catch site — shared behavior: scroll-reveal + mobile nav */
+/* Catch site — shared behavior: scroll-reveal, meters, mobile nav */
 (function () {
-  // Scroll reveal via IntersectionObserver
-  var els = document.querySelectorAll('.rv');
+  // Set progress-meter widths from data-w (avoids inline styles in markup)
+  document.querySelectorAll('.meter > span[data-w]').forEach(function (bar) {
+    bar.style.width = bar.getAttribute('data-w') + '%';
+  });
+
+  // Scroll reveal / line-draw via IntersectionObserver
+  var els = document.querySelectorAll('.reveal, .draw');
   if ('IntersectionObserver' in window && els.length) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -15,7 +20,7 @@
 
   // Mobile nav toggle
   var toggle = document.querySelector('.nav-toggle');
-  var links = document.querySelector('.nav-links');
+  var links = document.getElementById('navLinks');
   if (toggle && links) {
     toggle.addEventListener('click', function () {
       var open = links.classList.toggle('open');
@@ -28,7 +33,7 @@
 
   // Mark current nav link active
   var here = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav-links a[href]').forEach(function (a) {
+  document.querySelectorAll('.navlinks a[href]').forEach(function (a) {
     var href = a.getAttribute('href');
     if (href === here || (here === 'index.html' && href === '/')) a.classList.add('active');
   });
