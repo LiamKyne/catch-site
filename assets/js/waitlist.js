@@ -22,9 +22,13 @@
       if (!isEmail(email)) { msg.textContent = 'Please enter a valid email.'; msg.classList.add('err'); return; }
 
       if (!ENDPOINT || !ANON) {
-        // Not configured yet — fail gracefully but acknowledge intent.
-        msg.textContent = 'Thanks! The waitlist opens shortly — check back soon.';
-        msg.classList.add('ok'); input.value = '';
+        // Not configured => say so. This used to reply "Thanks! The waitlist
+        // opens shortly" and clear the field, which LOOKED like a successful
+        // signup while capturing nothing — the visitor walks away believing
+        // they're on the list and never hears from us again. Losing a genuinely
+        // interested club that way is far worse than admitting a broken form.
+        msg.textContent = 'The waitlist isn’t accepting signups yet — please try again soon.';
+        msg.classList.add('err');
         return;
       }
 
